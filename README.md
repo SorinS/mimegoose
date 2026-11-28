@@ -20,9 +20,9 @@ The namespaces follow Go's packages, so `mime::parse_media_type`,
 `quotedprintable::decode`, `multipart::next`, `textproto::get`.
 
 ```goose
-import mime from "SorinS/mimegoose@v0.9.4";
-import entropy from "SorinS/entropygoose@v0.9.4";   // mime needs it; the root declares it
-import sys from "SorinS/osgoose@v0.9.4";
+import mime from "SorinS/mimegoose@v0.9.5";
+import entropy from "SorinS/entropygoose@v0.9.5";   // mime needs it; the root declares it
+import sys from "SorinS/osgoose@v0.9.5";
 import mime.multipart;
 
 let mt = mime::parse_media_type(content_type);       // mt.err, mt.typ, mt.params

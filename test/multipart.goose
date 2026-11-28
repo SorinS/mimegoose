@@ -12,8 +12,8 @@
 
 import std;
 import mime from "..";
-import entropy from "SorinS/entropygoose@v0.9.4";
-import sys from "SorinS/osgoose@v0.9.4";
+import entropy from "SorinS/entropygoose@v0.9.5";
+import sys from "SorinS/osgoose@v0.9.5";
 import mime.textproto;
 import mime.multipart;
 import tv;

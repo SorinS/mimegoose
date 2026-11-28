@@ -9,8 +9,8 @@
 import std;
 import dictionary;
 import mime from "..";
-import entropy from "SorinS/entropygoose@v0.9.1";
-import sys from "SorinS/osgoose@v0.9.1";
+import entropy from "SorinS/entropygoose@v0.9.4";
+import sys from "SorinS/osgoose@v0.9.4";
 import mime.textproto;
 import tv;
 

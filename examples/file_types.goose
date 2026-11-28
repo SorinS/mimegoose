@@ -7,8 +7,8 @@
 import std;
 import os;
 import mime from "..";
-import entropy from "SorinS/entropygoose@v0.9.1";
-import sys from "SorinS/osgoose@v0.9.1";
+import entropy from "SorinS/entropygoose@v0.9.4";
+import sys from "SorinS/osgoose@v0.9.4";
 import mime.types;
 
 // The extension of a path, with its dot: "" if none.

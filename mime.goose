@@ -15,7 +15,7 @@ namespace mime;
 
 import std;
 import dictionary;
-import sys from "SorinS/osgoose@v0.9.1";
+import sys from "SorinS/osgoose@v0.9.4";
 import unicode;
 
 // --- Errors ------------------------------------------------------------------

@@ -7,7 +7,7 @@
 import std;
 import os;
 import mime from "..";
-import sys from "SorinS/osgoose@v0.9.6";
+import sys from "SorinS/osgoose@v0.9.8";
 import mime.encodedword;
 
 fn main() {

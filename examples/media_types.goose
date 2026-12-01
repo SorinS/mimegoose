@@ -8,8 +8,7 @@
 import std;
 import os;
 import mime from "..";
-import entropy from "SorinS/entropygoose@v0.9.5";
-import sys from "SorinS/osgoose@v0.9.5";
+import sys from "SorinS/osgoose@v0.9.6";
 
 fn main() {
     // A header value as a server sends it: the type is lower-cased,

@@ -4,8 +4,7 @@
 
 import std;
 import mime from "..";
-import entropy from "SorinS/entropygoose@v0.9.5";
-import sys from "SorinS/osgoose@v0.9.5";
+import sys from "SorinS/osgoose@v0.9.6";
 import tv;
 
 fn params_text(out: u8[>..]&, mt: const mime::MediaType&) {

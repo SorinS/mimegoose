@@ -10,7 +10,7 @@
 import std;
 import os;
 import mime from "..";
-import sys from "SorinS/osgoose@v0.9.8";
+import sys from "SorinS/goose-os@v0.9.8";
 import mime.textproto;
 import mime.multipart;
 import mime.formdata;
@@ -226,7 +226,7 @@ fn many_files() {
     var dir = temp_base();
     var rnd: u8[6] = [0; 6];
     assert(::random_bytes(rnd));
-    dir.append("mimegoose-test-");
+    dir.append("goose-mime-test-");
     for b in rnd { dir.push(mime::LOWERHEX[b >> 4]); dir.push(mime::LOWERHEX[b & 15]); }
     tv::check("temp dir", ::make_dir(dir));
     var w = multipart::new_writer();
@@ -336,7 +336,7 @@ fn private_temp_files() {
     var dir = temp_base();
     var rnd: u8[6] = [0; 6];
     assert(::random_bytes(rnd));
-    dir.append("mimegoose-priv-");
+    dir.append("goose-mime-priv-");
     for b in rnd { dir.push(mime::LOWERHEX[b >> 4]); dir.push(mime::LOWERHEX[b & 15]); }
     tv::check("temp dir", ::make_dir(dir));
     let p = str(dir, "/x");

@@ -9,7 +9,7 @@ import std;
 import os;
 import base64;
 import mime from "..";
-import sys from "SorinS/osgoose@v0.9.8";
+import sys from "SorinS/goose-os@v0.9.8";
 import mime.encodedword;
 import mime.quotedprintable;
 import mime.textproto;

@@ -7,7 +7,7 @@
 
 import std;
 import mime from "..";
-import sys from "SorinS/osgoose@v0.9.8";
+import sys from "SorinS/goose-os@v0.9.8";
 import mime.types;
 import tv;
 
